@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunrise Derby — Shoot Into The Sun</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1c22; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: system-ui, Arial, sans-serif; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #123; }
+  #hint { color: #cfe3e6; font-size: 13px; padding: 8px 12px; line-height: 1.5; }
+  #hint b { color: #ffd166; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint"><b>SUNRISE DERBY</b> — WASD / arrows move &middot; SPACE pass &middot; CLICK shoot toward the sun or the corner &middot; SHIFT sprint &middot; F open THE FINAL BALL in the final third &middot; ENTER continue at half-time / full-time. One rule: <b>SHOOT INTO THE SUN</b>.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
